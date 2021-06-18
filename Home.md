@@ -4,6 +4,6 @@
 
 Click on the links below or on the sidebar to navigate the wiki:
 
-* Commands
-* Architecture
-* Collaboration
+* [Commands](https://github.com/ajoscram/Jupi-Zordon-3400/wiki/Commands)
+* [Architecture](https://github.com/ajoscram/Jupi-Zordon-3400/wiki/Architecture)
+* [Collaboration](https://github.com/ajoscram/Jupi-Zordon-3400/wiki/Collaboration)
