@@ -1,7 +1,7 @@
 ### Add a new player
 #### `[!add | !a] discord_user summoner_name`
 
-Links a player's LoL account to their Discord account.
+Links a player's LoL account to their Discord account and adds them to the bot's database.
 
 **Parameters**
 * `discord_user`: The player's Discord username.
