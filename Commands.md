@@ -13,7 +13,7 @@ Links a player's LoL account to their Discord account and adds them to the bot's
 
 ---
 
-### Get or set the team channels
+### Get or set the team channels for the server
 #### `[!channels | !c] (team_channel_1 team_channel_2)`
 
 If no channel names are provided, returns the currently saved team channel names. Otherwise, sets the voice channels used by other commands on this bot to the provided channel names.
