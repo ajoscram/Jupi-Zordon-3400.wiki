@@ -11,4 +11,4 @@
 
 ### Reference
 
-* [discord.js documentation](https://discord.js.org/#/docs/main/stable/general/welcome)
+* [`discord.js` documentation](https://discord.js.org/#/docs/main/stable/general/welcome)
