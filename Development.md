@@ -1,4 +1,4 @@
-### Getting Started
+## Getting Started
 
 1. Install [a code editor](https://code.visualstudio.com/download)
 2. Install [Git](https://git-scm.com/download/win)
@@ -7,8 +7,8 @@
 5. Run `npm install` inside the project's root
 6. Ask other contributors for environment files needed to run the bot
 
-### Development Commands
+## Development Commands
 
-### Reference
+## Reference
 
 * [`discord.js` documentation](https://discord.js.org/#/docs/main/stable/general/welcome)
