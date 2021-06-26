@@ -1,5 +1,5 @@
-## Add a new player
-#### `[!add | !a] discord_user summoner_name`
+## Link a discord user to a summoner name
+#### `[!player| !p] discord_user summoner_name`
 
 Links a player's LoL account to their Discord account and adds them to the bot's database.
 
@@ -41,14 +41,24 @@ Calculates the probability of winning for each team on the team channels, based 
 * A total of exactly 5 players **must** be in each team channel to calculate the team's probability of winning.
 
 ## Record a match
-#### `[!record | !r]`
+#### `[!record | !r] (summoner_name)`
 
-Records the results of an ongoing match between players present in the team channels and updates player records and the ML model.
+Records the results of an ongoing match played by the specified playerand updates stat records and the ML model. If a summoner name is not provided, the discord player who called the command will be used instead.
+
+**Parameters**
+* `summoner_name`: The player's summoner name to look up.
+
+**Notes**
+* The player's LoL account must exist.
+* If no player is provided, the discord player who called the command needs to be added on the bot.
 
 ## Get a player's stats
 #### `[!stats | !s] (summoner_name)`
 
 Returns a player's aggregated stats by summoner name. If a summoner name is not provided, the stats linked to the discord account which made the request are returned instead.
+
+**Parameters**
+* `summoner_name`: The player's summoner name to look up.
 
 **Notes**
 * The player's account must exist.
