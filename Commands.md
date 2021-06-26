@@ -1,7 +1,7 @@
 ## Link a discord user to a summoner name
 #### `[!player| !p] discord_user summoner_name`
 
-Links a player's LoL account to their Discord account and adds them to the bot's database.
+Links a player's LoL account to their Discord account and adds them to the bot's database. If the player was already registered, it updates the player's names on both platforms.
 
 **Parameters**
 * `discord_user`: The player's Discord username.
@@ -10,6 +10,7 @@ Links a player's LoL account to their Discord account and adds them to the bot's
 **Notes**
 * Both accounts must exist.
 * The player must be a member of the server which called in the bot.
+* A player who was added previously cannot swap to another account.
 
 ## Get or set the team channels for the server
 #### `[!channels | !c] (team_channel_1 team_channel_2)`
