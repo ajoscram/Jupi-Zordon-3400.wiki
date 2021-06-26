@@ -13,13 +13,13 @@ Links a player's LoL account to their Discord account and adds them to the bot's
 * A player who was added previously cannot swap to another account.
 
 ## Get or set the team channels for the server
-#### `[!channels | !c] (team_channel_1 team_channel_2)`
+#### `[!channels | !c] (channel_1 channel_2)`
 
 If no channel names are provided, returns the currently saved team channel names. Otherwise, sets the voice channels used by other commands on this bot to the provided channel names.
 
 **Parameters**
-* `team_channel_1`: The first team's voice channel name.
-* `team_channel_2`: The second team's voice channel name.
+* `channel_1`: The first team's voice channel name.
+* `channel_2`: The second team's voice channel name.
 
 **Notes**
 * Both channel names must correspond to existing voice channels in the server.
@@ -44,7 +44,7 @@ Calculates the probability of winning for each team on the team channels, based 
 ## Record a match
 #### `[!record | !r] (summoner_name)`
 
-Records the results of an ongoing match played by the specified playerand updates stat records and the ML model. If a summoner name is not provided, the discord player who called the command will be used instead.
+Records the results of an ongoing match played by the specified player and updates stat records and the ML model. If a summoner name is not provided, the discord player who called the command will be used instead.
 
 **Parameters**
 * `summoner_name`: The player's summoner name to look up.
