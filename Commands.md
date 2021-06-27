@@ -1,5 +1,5 @@
 ## Link a discord user to a summoner name
-#### `[!player| !p] discord_user summoner_name`
+#### `[!link | !l] discord_user summoner_name`
 
 Links a player's LoL account to their Discord account and adds them to the bot's database. If the player was already registered, it updates the player's names on both platforms.
 
