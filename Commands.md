@@ -12,7 +12,7 @@ Links a player's LoL account to their Discord account and adds them to the bot's
 * The player must be a member of the server which called in the bot.
 * A player who was added previously cannot swap to another account.
 
-## Create balanced teams from players
+## Create balanced teams from players in a channel
 #### `[!balance | !b] (channel)`
 
 Provides a suggestion for a balanced 5v5 match between all players in the selected channel. If a channel name is not provided, the channel form which this command was called is used.
