@@ -21,7 +21,7 @@ Provides a suggestion for a balanced match between all players in the selected c
 * `channel`: The Discord channel where all the players are currently.
 
 **Notes**
-* A total of exactly 10 players **must** be in the team channels to calculate the teams.
+* A total of exactly 10 registered players **must** be in the team channels to calculate the teams.
 
 ## Record a match
 #### `[!record | !r] (summoner_name)`
