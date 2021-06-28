@@ -1,13 +1,29 @@
-## Components
+## [Components](https://drive.google.com/file/d/1trY5vvL9WHfxV9gp12THTR9J50sSGvT8/view?usp=sharing)
 
-![domain](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/components.png)
+![components](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/components.png)
 
-## Domain
+## [Domain](https://drive.google.com/file/d/1trY5vvL9WHfxV9gp12THTR9J50sSGvT8/view?usp=sharing)
 
-![domain](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/domain.png)
+![domain](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/domain.png)
 
 ## Processes
 
-### [Executing a Command](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIFEA9IGMCuoB2BzaBDaBhAewFtid0ATAKCpyWEICdoBVAZ0kZvc4FoA+ACIg2SJhQBc0AO6MwkNrmhjS5alWGjxAgEKFgEgFSGAPCdgA3SOmD9+xgDrpiCtjkyQae4AKKrKAGJ0DIwAnlJIjJA4wJB+ZJQAFACyru6QADQEhDaQ8MAAlDTxakH0TKG+JAmS0OiQ0omEAA6gOWxZqWxuHllEuflFVCWUvFX+FGUh4dAc4ABmxdWlwRVj-N5SI+re4zVSechokIkFQA)
+### [Executing a Command](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIFEA9IGMCuoB2BzaBDaBhAewFtid0ATAKCpyWEICdoBVAZ0kZvc4FoA+ACIg2SJhQBc0AO6MwkNrmhjS5alWGjxAgEKFgEgFSGAPCdgA3SOmD9+xgDrpiCtjkyQae4AKKrKAGJ0DIwAnlJIjJA4wJB+ZJQAFACyru6QAJRU8WpB9EyhviQJktDokNIpaR5ZOZS8Rf4UeSHh0BzgAGbZxbnBBQ383lJ16t6NJVKQiKixiUQ208AZQA)
 
-![executing a comand](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/sequence/executing_a_command.png)
+![executing a command](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/executing_a_command.png)
+
+### [Link a discord user to a summoner name](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIBkQHYGtoENoBMQGcDGB7AJw2gFdtJDph81ptSBbR-BSgKHYG0BaAPnjIACuFQBPSgGF8zVAgwAuaJAAekXKWCQAFAEpOgpCPFSZjORn4BZSNmyoA5pCVPgAERwFiAVQqFtWHhEGAByqIyQ+jZ2jpA8-IbGEoTSsvJKHkE+fgaIRqLJqeby-ABikMC4ABaULhUAykwsbP4MzKyUYRH65ZU1hPxJlL3VtdCuje0t2m3NneGR7EOEI-3xfKu1k3OE7JsDCXnLRRYK2x277IkFpmmWAkc3KWan0GwA7tDLADoI2pleDC+SgAGmg5xa+iujxMzzu-DcqGAqAARqgKEpSAAHPzAbTLKHXWEnEoPYRPEmKaC4QiQJGQABKkCx4DE+KehJhhRepOi9icSlpLLZ2GAhEQDl0QA)
+
+![link player](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/link_player.png)
+
+### [Create balanced teams from players in a channel](https://sequencediagram.org/index.html#initialData=C4S2BsFMAICEENzwHYGMaQB4gM6mQObTCTwC2OAUJQNoC0AfAkmpACqkUDCA9mWSgAmALmhZIqAK4kAFAEpqiYNFQALFMkjgAcuRgBefdGSTw4SgEhmKdB3I5e-IYwCykHDngFIo78ACSyABuPADWIIRc6sia4PKU0InQbh5ekHSM1qx23HwCyCLQURpalFo4MGolOnrQAIRGJmYJSVm2nA55zgwAIvDA8ABG8BW+kMDFMVoyVVM1ZJAKSdB9A8MVGUyINuwdjvmFk7GJZQXUbbv2+90pnt5jwACqFQBOOIFH05-gCrdpmxccp0nAVRD1cKgeC9BM9IC8aABdc7bbJ7LoFRirIYjHzQPwABSQAE84TgZOCcJDobD4QiFFj1ulMij2ld0YVCfASbTkSxWbkQYJGPiXpBBCBUMAoaJhnzIDJOdzEQoRWKJVKXgCWZcBQdRDRFXDEQAaaCG2lIyiAtGC5lyoHXUEqUX9SAAJUgAAdwESZAbiUaEabzYi6bydg72a53HdcaLvb68C8IgQ5EA)
+
+![](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/balance_teams.png)
+
+### [Record a match](https://sequencediagram.org/index.html#initialData=C4S2BsFMAICVIMYHsBOATaBDaBbTwEALAKGIG0BaAPnmXQFl8iBhJHPAOzQC5pIAPRAFdgkABQBKUpnDBoAZyHskHSCgBymHDAC8O6ByHhwxAJC1UaRgUKt2mLtXqR58zAHNIvT8ACSHADckAGs1SWJoSOhnVw9ICmoLBiZbNk4eaAAREHk6NABVeTUIqJLIpKsUu3TqTPxMACNMIu9IYAAFcEwATzDs3MtCtSkorPqmooSaREtrFjSHDM6e4tGKudT7R2m8jerF3kVlVRRofQAHLt6UADoAZSUcFWLIcCKFR+eNLRgAQn1DMYzOsqgttg9jmoAGJtIhqVrACFPE5iI7ItSabQjKJIr4wmxqKYgmz7Li8XEnMpwGbJElgtCJGmVOlbDJor5naAUl5cUjEYnzVnUfFwlAIgDyHHcSBAUo2qM+JykIsIhKoGxV8OgPkl0tl7nl7KVxA1sNVKCmmrF0F1MrlKWIVqJTL29N4tv1Gz5As2NXVLjcngRdzUATCUhigfijN2oNZ5NDxX5Lrjfp9pIyHvtNhuRRQYdO+hD+eKpmTsZZfrqwEazS80FleeAYizBpSUnLs1TixjXcrB2gCBQkHwkFbG3gl26LaldrbNik6fpTgDcW4w6nqOAKH1HfASCQ52iKTOAKMJjWKf72yX8egAHdMGBoABmAAMChmXHkpHMV8FfpWgi8rju2ZhOuqKRAdqbQgbOnpgaYpoEhawpmlqXqmE6va0gBBxepAvKkLeab-r6A7gLKwTcig8hiBsAA0NrwdmRAdp2uHkTeZEZrwGy5omhZcoJxE8cuVDVrWLQNhwTb0WBJE9jsfZ4WSQ4jqI4oiMg2iTuA04bIuYlCv6sRBhu+lbjuUoSEAA)
+
+![](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/record_match.png)
+
+### [Get a player's stats](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIHFONAhtADuJBPSAnA5AM7QHBLAEBQFA2gLQB88wAChtjgMqnkDCA9gFsBSAHYATAFzRIAD0gBjAK7BIACgCUVJOEQFFQviNwA5JAJgBeC9BGLw4CgEgmrLLi5kC-IaLEMAspAEBEgA5pBS4cAAkiIAbnwA1rgaFNDp0IHBYZC0DC5s7txegsLiUgAiIATyfDhiAKoEuGkZrekFbpzF3mV+9BVkSABGSM2RCK7sqlU1dY3NOJoZ0IOko815jJOF3Z69vlJTLSud7B68pb75O10XJT7lxPoChrjQ1uhdAHQcL284CiQcDNZ4GIw4UzmaAAQmstnsTjORX2V3EDDWIzGEWgUT+4JSegJkLMkGWGUxG1yNxYu3uBye+NeEPacFu5x6aP6yL2l0ekjBzPe1iZAKB4ioPPpXIxQypE2AoohAHk4rhtOB7qoiUKlhRKditlLOfypErcKr1fZ7pL2Si+X0acdeQ8+hJ5DhIGRIAAlSDoTCqc04S04DX3TTG1H8gJBELhCSegNB-4qtVh63FdRAA)
+
+![](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/get_player_stats.png)
