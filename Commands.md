@@ -35,6 +35,7 @@ Records the results of an ongoing match played by the specified player and updat
 * The player's LoL account must exist.
 * If no player is provided, the discord player who called the command needs to be added on the bot.
 * Once the match is ongoing and before it is over, the bot will send a message making a prediction on its outcome.
+* If a match is already being recorded it can't be readded.
 
 ## Get a player's stats
 #### `[!stats | !s] (summoner_name)`
