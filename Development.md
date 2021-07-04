@@ -9,6 +9,9 @@
 
 ## Development Commands
 
+* `npm run dev`: Runs a `nodemon` instance which restarts the server whenever you save a new file.
+* `npm run test`: Runs a `nodemon` instance which runs all the tests in the project.
+
 ## Reference
 
 * [`discord.js` documentation](https://discord.js.org/#/docs/main/stable/general/welcome)
