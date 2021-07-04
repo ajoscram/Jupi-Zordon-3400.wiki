@@ -4,7 +4,7 @@
 
 ## [Model](https://drive.google.com/file/d/1trY5vvL9WHfxV9gp12THTR9J50sSGvT8/view?usp=sharing)
 
-![model](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/domain.png)
+![model](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/model.png)
 
 ## Processes
 
