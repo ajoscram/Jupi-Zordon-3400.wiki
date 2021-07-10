@@ -7,10 +7,28 @@
 5. Run `npm install` inside the project's root
 6. Ask other contributors for environment files needed to run the bot
 
-## Development Commands
+## Node Commands
 
 * `npm run dev`: Runs a `nodemon` instance which restarts the server whenever you save a new file.
 * `npm run test`: Runs a `nodemon` instance which runs all the tests in the project.
+
+## Git Commands
+
+### Getting the latest version of the code from GitHub
+
+1. `git pull`: Retreives the last version of the code in the repo **for your current branch** 
+
+### Committing changes locally
+
+1. `git add`: Stages all files for committing
+2. `git status`: Shows the state of all files inside the directory
+3. `git commit -m "message which explains changes"`: Creates a local commit with your changes
+
+### Pushing changes to GitHub
+
+1. `git push`: Pushes every commit made to the default remote repo
+
+To set up GitHub as your default repo **for the branch you're working on**, add `-u origin develop` at the end of the command the first time you call it.
 
 ## Reference
 
