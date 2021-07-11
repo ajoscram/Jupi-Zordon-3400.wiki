@@ -9,7 +9,7 @@
 
 ## Node Commands
 
-* `npm install`: Installs all packages declared in `package.json`.
+* `npm install`: Installs all packages declared in `package.json`. Run this when you clone the repo once.
 * `npm run dev`: Runs a `nodemon` instance which restarts the server whenever you save a new file.
 * `npm run test`: Runs a `nodemon` instance which runs all the tests in the project.
 
