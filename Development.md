@@ -29,7 +29,7 @@
 
 1. `git push`: Pushes every commit made to the default remote repo
 
-To set up GitHub as your default repo **for the branch you're working on**, add `-u origin develop` at the end of the command the first time you call it.
+To set up GitHub as your default repo **for the branch you're working on**, add `--set-upstream origin develop` at the end of the command the first time you call it.
 
 ## Reference
 
