@@ -1,5 +1,5 @@
 ## Link a discord user to a summoner name
-**`[!link | !l] discord_user summoner_name`**
+`[!link | !l] discord_user summoner_name`
 
 Links a player's LoL account to their Discord account and adds them to the bot's database. If the player was already registered, it updates the player's names on both platforms.
 
@@ -13,7 +13,7 @@ Links a player's LoL account to their Discord account and adds them to the bot's
 * A player who was added previously cannot swap to another account.
 
 ## Create balanced teams from players in a channel
-#### `[!balance | !b] (channel)`
+`[!balance | !b] (channel)`
 
 Provides a suggestion for a balanced match between all players in the selected channel. If a channel name is not provided, the channel from which this command was called is used.
 
@@ -24,7 +24,7 @@ Provides a suggestion for a balanced match between all players in the selected c
 * A total of exactly 10 registered players **must** be in the team channels to calculate the teams.
 
 ## Record a match
-#### `[!record | !r] (summoner_name)`
+`[!record | !r] (summoner_name)`
 
 Records the results of an ongoing match played by the specified player and updates stat records and the ML model. If a summoner name is not provided, the discord player who called the command will be used instead.
 
@@ -38,7 +38,7 @@ Records the results of an ongoing match played by the specified player and updat
 * If a match is already being recorded it can't be readded.
 
 ## Get a player's stats
-#### `[!stats | !s] (summoner_name)`
+`[!stats | !s] (summoner_name)`
 
 Returns a player's aggregated stats by summoner name. If a summoner name is not provided, the stats linked to the discord account which made the request are returned instead.
 
