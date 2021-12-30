@@ -6,6 +6,10 @@
 
 ![model](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/model.png)
 
+## Data
+
+![data](https://raw.githubusercontent.com/ajoscram/Jupi-Zordon-3400/develop/docs/img/database.png)
+
 ## Processes
 
 ### [Executing a Command](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIFEA9IGMCuoB2BzaBDaBhAewFtid0ATAKCpyWEICdoBVAZ0kZvc4FoA+ACIg2SJhQLgQkdMABc0AO6MwkNrmhjS5alWGjxk6bIH6xjCQHVGOAA63OcgFROAPK9gA3GcH78XADroALJqbDiYkDRmhtZ2DowCAEKE8raMhEhhoWzhkQAUOXmQAJQ0KcACRNqUAGJ0DIwAngrAzfiMkDjAkNVklIVhEaU0hLbAmiT9Eoo46gBmhCiUVACQfTr19ExNVVM6CuiQimsblLx7NRRbjS3QHODzp-t1DTsX-BUKZ7qrFcmpb6EWSQeATAC80EiwCIILBg1ywzKf1Sl2mClByDQkHysJ6YLKMgoQA)
