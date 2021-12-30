@@ -1,12 +1,12 @@
 ## [Components](https://drive.google.com/file/d/1trY5vvL9WHfxV9gp12THTR9J50sSGvT8/view?usp=sharing)
 
-![components](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/components.png)
+![components](https://raw.githubusercontent.com/ajoscram/Jupi-Zordon-3400/develop/docs/img/components.png)
 
 ## [Model](https://drive.google.com/file/d/1trY5vvL9WHfxV9gp12THTR9J50sSGvT8/view?usp=sharing)
 
-![model](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/model.png)
+![model](https://raw.githubusercontent.com/ajoscram/Jupi-Zordon-3400/develop/docs/img/model.png)
 
-## Data
+## [Data](https://drive.google.com/file/d/1trY5vvL9WHfxV9gp12THTR9J50sSGvT8/view?usp=sharing)
 
 ![data](https://raw.githubusercontent.com/ajoscram/Jupi-Zordon-3400/develop/docs/img/database.png)
 
