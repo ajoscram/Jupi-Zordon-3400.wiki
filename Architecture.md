@@ -16,7 +16,7 @@
 
 ![executing a command](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/executing_a_command.png)
 
-### [Link a discord user to a summoner name](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIBkQHYGtoENoBMQGcDGB7AJw2gFdtJDph81ptSBbR-BSgKHYG0BaAPnjIAgrgKkEwAML5mqBBgBc0SAA9IuUsEgAKAJSdBSEWInTZ8-gGVKAN0pKA5pGABVCoW3lKCVI0j7rQjtCHn5DY3xxKRlGOUVoNw52cNFI0xi4qyYWNkIAMWdcAAt7aCdgS2zWSm0GZmrCADlff3ZK+tyC4GLKUIFEI1Sos1j5BXacpJSTaPMMMIGI4Yyx6DYAd2gliQAdBG0JhoAaBPd9ZMWh9Ln+ABFUYFQAI1QKJVIAB3dgbW3gc+maVmo3mfAAspBsNhUE4lBR5L8rv8gA)
+### [Link a discord user to a summoner name](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIBkQHYGtoENoBMQGcDGB7AJw2gFdtJDph81ptSBbR-BSgKHYG0BaAPnjIAgrgKkEwAML5mqBBgBc0SAA9IuUsEgAKAJSdBSEWInTZ8-gGUmLNoQBikYLgAWlJQHMn15q0raGXzsAOVRGSH0fW0pHZzdCHn5DY3xxKRlGOUUov0JOVHBgMgpCBDCYAF4K6ARScHB2AEhk0VTTDKz+AFlIbGxUL08nIU0XIj12aCnoHr6ByESBRCNWtLNM+SUAVRL2SHAKYsoy8OgAQmra+snplpN08wwrSgA3d2gvYB3-cmPy-Wm0Esr0oizubQeG0U0G+eUg8gMyxSaw6FiWwlW7UeSjYAHdoMiJAAdBDaHJ2AA0MJK+nY4JRj34ABFUMBUAAjVAUJSkAAOJWA2kJwFp9KxUO6vX6g3o8IwQsxIqAA)
 
 ![link player](https://github.com/ajoscram/Jupi-Zordon-3400/blob/main/docs/img/sequence/link_player.png)
 
