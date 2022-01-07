@@ -4,8 +4,8 @@
 Links a player's LoL account to their Discord account. If the player was already linked, it updates the player's names for both platforms. If the Discord user is omitted then the discord account that made the request is used instead.
 
 **Parameters**
-* `discord_user`: The player's Discord username.
 * `summoner_name`: The player's League of Legends summoner name.
+* `discord_user`: The player's Discord username.
 
 **Notes**
 * Both accounts must exist.
