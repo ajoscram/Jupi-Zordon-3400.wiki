@@ -37,7 +37,7 @@ Provides a suggestion for a balanced match between all players in the selected c
 ## Record an ongoing match
 `[!record | !r] (summoner_name)`
 
-Records an ongoing custom match played by the player specified. If no summoner name is provided, the discord player who called the command will be used instead. That player must be linked on the bot.
+Records an ongoing custom match played by the player specified. A maximum of 4 matches can be recorded at any given time. To free up slots for more matches you can either keep or discard existing recorded matches. If no summoner name is provided, the discord player who called the command will be used instead. That player must be linked on the bot.
 
 **Parameters**
 * `summoner_name`: The player's summoner name to look up.
